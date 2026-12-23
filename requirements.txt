@@ -1,0 +1,3 @@
+# Application dependency only; this documentation pack does not include dashboard.py.
+# Pin a verified version after target-environment validation.
+oracledb
